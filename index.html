@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Моя особиста сторінка | Anastasiia Pitierova</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="theme-light">
+  <header class="topbar">
+    <nav class="nav wrapper" aria-label="Головне меню">
+      <a class="logo" href="#home">AP</a>
+      <button class="menu-button" id="menuToggle" type="button" aria-label="Відкрити меню" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <div class="nav-links">
+        <a href="#about">Про мене</a>
+        <a href="#grades">Оцінки</a>
+        <a href="#movies">Фільми</a>
+        <a href="#moods">Настрої</a>
+        <a href="#place">Херсон</a>
+        <a href="#gallery">Галерея</a>
+        <a href="project.html">3D-проєкт</a>
+      </div>
+      <button class="theme-button" id="themeToggle" type="button">Темна тема</button>
+    </nav>
+  </header>
+
+  <main class="wrapper">
+    <section class="hero section" id="home">
+      <div class="hero-text">
+        <p class="eyebrow">Моя особиста сторінка</p>
+        <h1>Anastasiia Pitierova</h1>
+        <a class="mail-link" href="mailto:nastapiterova5@gmail.com">nastapiterova5@gmail.com</a>
+        <p class="intro">
+          Сторінка з особистою інформацією, навчальними результатами,
+          улюбленими фільмами, настроями та невеликою історією про Херсонщину.
+        </p>
+      </div>
+      <div class="profile-photo">
+        <img src="assets/міньйон.jpg" alt="Особисте фото">
+      </div>
+    </section>
+
+    <section class="section glass" id="about">
+      <div class="section-title">
+        <p class="eyebrow">Три слова</p>
+        <h2>Як мене можна описати</h2>
+      </div>
+      <div class="tags">
+        <span>Допитлива</span>
+        <span>Фантазерка</span>
+        <span>Дружелюбна</span>
+      </div>
+      <blockquote>
+        <p>Ніколи не помиляється той, хто нічого не робить.</p>
+        <cite>Теодор Рузвельт</cite>
+      </blockquote>
+    </section>
+
+    <section class="section" id="grades">
+      <div class="section-title center">
+        <p class="eyebrow">Попередній семестр</p>
+        <h2>Дисципліни, викладачі та оцінки</h2>
+      </div>
+      <div class="table-wrap glass">
+        <table>
+          <thead>
+            <tr>
+              <th>№</th>
+              <th>Дисципліна</th>
+              <th>Викладач</th>
+              <th>Е/З</th>
+              <th>Тип</th>
+              <th>Нац.</th>
+              <th>Бал</th>
+              <th>ECTS</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>1</td>
+              <td>Математична логіка, теорія алгоритмів та структури даних</td>
+              <td>Татарінова О.А. [КМПС]</td>
+              <td>Е</td>
+              <td>Р</td>
+              <td>4</td>
+              <td>75</td>
+              <td>C</td>
+            </tr>
+            <tr>
+              <td>2</td>
+              <td>Нарисна геометрія в задачах візуалізації</td>
+              <td>Федченко Г.В. [ГМКГ]</td>
+              <td>Е</td>
+              <td>Р</td>
+              <td>3</td>
+              <td>70</td>
+              <td>D</td>
+            </tr>
+            <tr>
+              <td>3</td>
+              <td>Організація баз даних</td>
+              <td>Мартиненко Г.Ю. [ММІОІ]</td>
+              <td>Е</td>
+              <td>КР</td>
+              <td>5</td>
+              <td>100</td>
+              <td>A</td>
+            </tr>
+            <tr>
+              <td>4</td>
+              <td>Програмування GUI</td>
+              <td>Дашкевич А.О. [ГМКГ]</td>
+              <td>Е</td>
+              <td>Р</td>
+              <td>5</td>
+              <td>91</td>
+              <td>A</td>
+            </tr>
+            <tr>
+              <td>5</td>
+              <td>Технології програмування</td>
+              <td>Шаповалова М.І. [ММІОІ]</td>
+              <td>Е</td>
+              <td>КР</td>
+              <td>5</td>
+              <td>90</td>
+              <td>A</td>
+            </tr>
+            <tr>
+              <td>6</td>
+              <td>Іноземна мова</td>
+              <td>Картун Н.О. [МКІМ]</td>
+              <td>З</td>
+              <td>-</td>
+              <td>5</td>
+              <td>90</td>
+              <td>A</td>
+            </tr>
+            <tr>
+              <td>7</td>
+              <td>ОК СВУ</td>
+              <td>Ширяєва С.В. [ФВ]</td>
+              <td>З</td>
+              <td>-</td>
+              <td>5</td>
+              <td>100</td>
+              <td>A</td>
+            </tr>
+            <tr>
+              <td>8</td>
+              <td>Правознавство</td>
+              <td>Кузьменко О.В. [П]</td>
+              <td>З</td>
+              <td>РЕ</td>
+              <td>4</td>
+              <td>75</td>
+              <td>C</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="section" id="movies">
+      <div class="section-title center">
+        <p class="eyebrow">Топ-5</p>
+        <h2>Улюблені фільми та серіали</h2>
+      </div>
+      <div class="movie-carousel glass" aria-live="polite">
+        <button class="movie-button movie-prev" id="prevMovie" type="button" aria-label="Попередній фільм">‹</button>
+        <div class="movie-track">
+          <article class="movie-card active">
+            <img src="assets/Dark_Knight.jpg" alt="Обкладинка фільму Темний лицар">
+            <div>
+              <p class="movie-number">01</p>
+              <h3>Темний лицар</h3>
+              <a href="https://www.imdb.com/title/tt0468569/" target="_blank" rel="noopener">Відкрити сторінку</a>
+            </div>
+          </article>
+          <article class="movie-card">
+            <img src="assets/Диктатор.jpg" alt="Обкладинка фільму Диктатор">
+            <div>
+              <p class="movie-number">02</p>
+              <h3>Диктатор</h3>
+              <a href="https://www.imdb.com/title/tt1645170/" target="_blank" rel="noopener">Відкрити сторінку</a>
+            </div>
+          </article>
+          <article class="movie-card">
+            <img src="assets/ніндзяго.jpg" alt="Обкладинка Ніндзяго">
+            <div>
+              <p class="movie-number">03</p>
+              <h3>Ніндзяго</h3>
+              <a href="https://www.imdb.com/title/tt3014284/" target="_blank" rel="noopener">Відкрити сторінку</a>
+            </div>
+          </article>
+          <article class="movie-card">
+            <img src="assets/Superbad_Poster.png" alt="Обкладинка фільму Superbad">
+            <div>
+              <p class="movie-number">04</p>
+              <h3>Superbad</h3>
+              <a href="https://www.imdb.com/title/tt0829482/" target="_blank" rel="noopener">Відкрити сторінку</a>
+            </div>
+          </article>
+          <article class="movie-card">
+            <img src="assets/корпорація.jpg" alt="Обкладинка шоу Корпорація змов">
+            <div>
+              <p class="movie-number">05</p>
+              <h3>Корпорація змов</h3>
+              <a href="https://www.imdb.com/title/tt10231312/" target="_blank" rel="noopener">Відкрити сторінку</a>
+            </div>
+          </article>
+        </div>
+        <button class="movie-button movie-next" id="nextMovie" type="button" aria-label="Наступний фільм">›</button>
+        <div class="movie-dots" id="movieDots" aria-label="Індикатори фільмів"></div>
+      </div>
+    </section>
+
+    <section class="section" id="moods">
+      <div class="section-title center">
+        <p class="eyebrow">Настрої</p>
+        <h2>Три фото, які показують мене</h2>
+      </div>
+      <div class="mood-grid">
+        <article class="mood-card glass">
+          <img src="assets/happy.jpg" alt="Фото у щасливому настрої">
+          <h3>Щаслива</h3>
+        </article>
+        <article class="mood-card glass">
+          <img src="assets/sad.jpg" alt="Фото у сумному настрої">
+          <h3>Сумна</h3>
+        </article>
+        <article class="mood-card glass">
+          <img src="assets/sadbob.jpg" alt="Фото у настрої зараз">
+          <h3>Зараз</h3>
+        </article>
+      </div>
+    </section>
+
+    <section class="section place" id="place">
+      <div class="place-text glass">
+        <p class="eyebrow">Місце народження</p>
+        <h2>Херсонщина</h2>
+        <p>
+          Херсонщина особлива тим, що поруч існують дуже різні природні світи.
+          Тут є рожеві озера з незвичним кольором води, Олешківські піски з
+          майже пустельним ландшафтом, біосферний заповідник Асканія-Нова та
+          море, яке робить цей край теплим, відкритим і дуже живим.
+        </p>
+      </div>
+      <div class="map-frame glass">
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d87643.09376781828!2d32.52520912762952!3d46.649542749227024!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x40c41aa25d9bf967%3A0xf3a5478c8e3121fe!2z0KXQtdGA0YHQvtC9LCDQpdC10YDRgdC-0L3RgdGM0LrQsCDQvtCx0LvQsNGB0YLRjCwg0KPQutGA0LDRl9C90LAsIDczMDAw!5e0!3m2!1suk!2sde!4v1779758796228!5m2!1suk!2sde" title="Google карта Херсона" allowfullscreen loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+    </section>
+
+    <section class="section" id="gallery">
+      <div class="section-title center">
+        <p class="eyebrow">Слайд-шоу</p>
+        <h2>Фото на тему Херсонщини</h2>
+      </div>
+      <div class="slideshow glass" aria-live="polite">
+        <button class="slide-button prev" id="prevSlide" type="button" aria-label="Попередній слайд">‹</button>
+        <div class="slides">
+          <figure class="slide active">
+            <img src="assets/рожеве_озеро.jpg" alt="Фото рожевого озера на Херсонщині">
+            <figcaption>Рожеве озеро</figcaption>
+          </figure>
+          <figure class="slide">
+            <img src="assets/піски.jpg" alt="Фото Олешківських пісків">
+            <figcaption>Олешківські піски</figcaption>
+          </figure>
+          <figure class="slide">
+            <img src="assets/асканія.jpg" alt="Фото заповідника Асканія-Нова">
+            <figcaption>Асканія-Нова</figcaption>
+          </figure>
+          <figure class="slide">
+            <img src="assets/more_shel_port.jpg" alt="Фото моря біля Херсонщини">
+            <figcaption>Море</figcaption>
+          </figure>
+        </div>
+        <button class="slide-button next" id="nextSlide" type="button" aria-label="Наступний слайд">›</button>
+        <div class="slide-dots" id="slideDots" aria-label="Індикатори слайдів"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© 2026 Anastasiia Pitierova</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
